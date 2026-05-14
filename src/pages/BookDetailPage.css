@@ -1,0 +1,336 @@
+.detail-page {
+  min-height: calc(100vh - 64px);
+  padding: 36px 24px;
+}
+
+.detail-inner {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.breadcrumb {
+  font-size: 13px;
+  color: var(--brown-light);
+  margin-bottom: 28px;
+}
+
+.breadcrumb a {
+  color: var(--amber);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+.detail-left {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: sticky;
+  top: 90px;
+}
+
+.detail-cover {
+  width: 100%;
+  aspect-ratio: 3/4;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.detail-initials {
+  font-family: var(--font-display);
+  font-size: 52px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 4px;
+}
+
+.detail-avail-badge {
+  text-align: center;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.detail-avail-badge.avail {
+  background: rgba(90,200,120,0.12);
+  color: var(--sage);
+  border: 1px solid rgba(90,200,120,0.25);
+}
+
+.detail-avail-badge.unavail {
+  background: rgba(220,90,70,0.1);
+  color: var(--red);
+  border: 1px solid rgba(220,90,70,0.2);
+}
+
+.admin-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.edit-btn {
+  display: block;
+  text-align: center;
+  background: var(--ink);
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.edit-btn:hover {
+  background: var(--brown);
+}
+
+.delete-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1.5px solid rgba(192,57,43,0.3);
+  background: rgba(192,57,43,0.06);
+  color: var(--red);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.delete-btn:hover,
+.delete-btn.confirm {
+  background: var(--red);
+  color: white;
+  border-color: var(--red);
+}
+
+.cancel-btn {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 13px;
+  border: 1.5px solid var(--border-dark);
+  background: none;
+  color: var(--ink-light);
+  cursor: pointer;
+}
+
+/* Right side */
+.detail-category {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--amber);
+}
+
+.detail-title {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.2;
+  margin-top: 8px;
+  margin-bottom: 6px;
+}
+
+.detail-author {
+  font-size: 16px;
+  color: var(--brown-light);
+  margin-bottom: 14px;
+}
+
+.detail-rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.stars {
+  font-size: 18px;
+  color: var(--amber);
+  letter-spacing: -2px;
+}
+
+.rating-num {
+  font-size: 14px;
+  color: var(--brown-light);
+  font-weight: 600;
+}
+
+.detail-description {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--ink-light);
+  margin-bottom: 28px;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 28px;
+}
+
+.meta-item {
+  background: white;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.meta-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--brown-light);
+  font-weight: 600;
+}
+
+.meta-value {
+  font-size: 14px;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+/* Issue section */
+.issue-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.issue-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  background: var(--ink);
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.issue-btn:hover:not(:disabled) {
+  background: var(--amber);
+}
+
+.issue-btn:disabled {
+  background: var(--border-dark);
+  cursor: not-allowed;
+  color: var(--brown-light);
+}
+
+.issue-note {
+  font-size: 12px;
+  color: var(--brown-light);
+  text-align: center;
+}
+
+.issue-info {
+  background: white;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.issue-status {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.issue-status.issued {
+  background: rgba(90,122,90,0.1);
+  color: var(--sage);
+}
+
+.issue-status.overdue {
+  background: rgba(192,57,43,0.1);
+  color: var(--red);
+}
+
+.issue-dates {
+  font-size: 13px;
+  color: var(--ink-light);
+}
+
+.text-red {
+  color: var(--red);
+}
+
+.return-btn {
+  width: 100%;
+  padding: 11px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1.5px solid var(--sage);
+  background: rgba(90,122,90,0.08);
+  color: var(--sage);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.return-btn:hover {
+  background: var(--sage);
+  color: white;
+}
+
+.not-found {
+  text-align: center;
+  padding: 80px 24px;
+}
+
+.not-found h2 {
+  margin-bottom: 16px;
+  color: var(--ink);
+}
+
+.not-found a {
+  color: var(--amber);
+}
+
+@media (max-width: 768px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-left {
+    position: static;
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  .detail-title {
+    font-size: 26px;
+  }
+}

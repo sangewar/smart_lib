@@ -1,0 +1,154 @@
+.form-page {
+  min-height: calc(100vh - 64px);
+  padding: 40px 24px;
+  background: var(--cream);
+}
+
+.form-inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.form-header {
+  margin-bottom: 32px;
+}
+
+.form-title {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.form-sub {
+  font-size: 14px;
+  color: var(--brown-light);
+}
+
+.book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.form-section {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+}
+
+.section-title {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--brown-light);
+  margin-bottom: 20px;
+}
+
+.form-row {
+  margin-bottom: 16px;
+}
+
+.form-row.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.fg {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fg label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-light);
+}
+
+.fg input,
+.fg select,
+.fg textarea {
+  padding: 10px 13px;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--ink);
+  background: white;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+
+.fg input:focus,
+.fg select:focus,
+.fg textarea:focus {
+  border-color: var(--amber);
+  box-shadow: 0 0 0 3px rgba(212,132,26,0.1);
+}
+
+.fg input.error,
+.fg textarea.error {
+  border-color: var(--red);
+}
+
+.fg textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.fe {
+  font-size: 12px;
+  color: var(--red);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.cancel-action {
+  padding: 11px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1.5px solid var(--border-dark);
+  background: none;
+  color: var(--ink-light);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.cancel-action:hover {
+  background: var(--border);
+}
+
+.submit-action {
+  padding: 11px 28px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  background: var(--ink);
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submit-action:hover {
+  background: var(--amber);
+}
+
+@media (max-width: 600px) {
+  .form-row.two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .form-section {
+    padding: 20px;
+  }
+}
