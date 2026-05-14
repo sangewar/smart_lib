@@ -38,7 +38,7 @@ A frontend-only React application for managing a library — books, members, iss
 
 | Role   | Email                  | Password    |
 |--------|------------------------|-------------|
-| Member | arjun@example.com      | password123 |
+| Member | srikanth@example.com      | password123 |
 | Admin  | admin@library.com      | admin123    |
 
 Admins can add, edit, and delete books. Members can issue and return books.
